@@ -1,0 +1,20 @@
+# ── Secretos: NUNCA se suben ──
+.env
+*.env
+!.env.example
+*.key
+*.pem
+*_rsa
+*_ed25519
+wg0.conf
+**/wireguard/**/*.conf
+*.secret
+
+# ── Datos generados por los contenedores ──
+servicios/**/data/
+servicios/**/logs/
+
+# ── Sistema / editores ──
+.DS_Store
+*.swp
+.vscode/
